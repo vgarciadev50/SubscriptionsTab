@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Privacy Policy — YouTube Subscriptions Tab</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+        max-width: 720px;
+        margin: 40px auto;
+        padding: 0 20px;
+        color: #222;
+        line-height: 1.6;
+      }
+      h1 { margin-bottom: 0; }
+      .meta { color: #666; margin-top: 4px; margin-bottom: 32px; }
+      h2 { margin-top: 32px; }
+      ul { padding-left: 20px; }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy</h1>
+    <p class="meta">YouTube Subscriptions Tab · Last updated: 2026-05-14</p>
+
+    <p>
+      This extension ("the extension") is provided by <strong>vgarciadev</strong>.
+      We respect your privacy. This document explains exactly what data the
+      extension touches.
+    </p>
+
+    <h2>What the extension does</h2>
+    <p>
+      The extension shows you a chronological list of the latest videos from
+      the YouTube channels you are subscribed to. It uses the official
+      <strong>YouTube Data API v3</strong> in read-only mode, with your
+      explicit consent via Google Sign-In.
+    </p>
+
+    <h2>Data collected and stored</h2>
+    <ul>
+      <li>
+        <strong>Stored locally on your device only</strong>, in the browser's
+        extension storage: the list of channels you are subscribed to (channel
+        ids, names, avatars) and the recent videos returned by the YouTube
+        Data API (title, thumbnail, duration, publish date, view count).
+      </li>
+      <li>
+        <strong>No browsing history, no watch history, no personal data</strong>
+        is collected, transmitted, or stored on any server we control.
+      </li>
+      <li>
+        We do not have a server. The OAuth access token is held by Chrome's
+        <code>chrome.identity</code> API; the extension never sees a refresh
+        token, never persists the access token outside Chrome's own storage,
+        and does not transmit it anywhere except to Google's API.
+      </li>
+    </ul>
+
+    <h2>Use of Google user data</h2>
+    <p>
+      The only Google scope requested is
+      <code>https://www.googleapis.com/auth/youtube.readonly</code>. With this
+      scope the extension can read your subscriptions list and each
+      channel's public uploads. It cannot post, like, comment, subscribe,
+      unsubscribe, or modify anything on your account. Use of this data is
+      strictly limited to displaying it inside the extension's own page —
+      it is never sold, shared with third parties for advertising, or used
+      for any other purpose.
+    </p>
+
+    <h2>Network requests</h2>
+    <p>The extension makes requests to:</p>
+    <ul>
+      <li>
+        <code>accounts.google.com</code> — only during sign-in, to obtain an
+        OAuth access token. Handled by Chrome's identity API.
+      </li>
+      <li>
+        <code>www.googleapis.com</code> — official YouTube Data API v3
+        endpoints (subscriptions.list, playlistItems.list, videos.list).
+      </li>
+      <li>
+        <code>oauth2.googleapis.com</code> — to revoke the access token when
+        you sign out.
+      </li>
+      <li>
+        <code>i.ytimg.com</code> / <code>yt3.googleusercontent.com</code> —
+        only when your browser loads thumbnail and avatar images served by
+        YouTube's public CDN.
+      </li>
+    </ul>
+
+    <p>
+      The extension is provided free of charge. Donations are optional; the
+      "Support" link in the topbar opens an external donation page in a new
+      tab — the donation provider (e.g. Buy Me a Coffee, Ko-fi, GitHub
+      Sponsors) handles the transaction independently and we never see your
+      payment details.
+    </p>
+
+    <h2>Permissions used</h2>
+    <ul>
+      <li><strong>storage</strong> — keep your subscriptions and video list locally.</li>
+      <li><strong>alarms</strong> — refresh in the background every 60 minutes.</li>
+      <li><strong>identity</strong> — Google Sign-In via Chrome's OAuth flow.</li>
+      <li><strong>host permission for googleapis.com</strong> — call the YouTube Data API.</li>
+    </ul>
+
+    <h2>Third parties</h2>
+    <ul>
+      <li><strong>Google / YouTube</strong> — official Data API. Subject to Google's privacy policy.</li>
+      <li><strong>Donation provider (optional)</strong> — only if you click the Support link. Subject to their privacy policy.</li>
+    </ul>
+
+    <h2>Data deletion</h2>
+    <p>
+      Uninstalling the extension removes all locally stored data. You can also
+      sign out at any time using the "Sign out" button in the extension, which
+      revokes the OAuth token and clears all cached subscription and video data
+      from your device.
+    </p>
+    <p>
+      To revoke the extension's access to your Google account at any time,
+      visit your
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions page</a>
+      and remove "YouTube Subscriptions Tab" from the list.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this policy from time to time. Material changes will be
+      reflected in the "Last updated" date at the top of this page. Continued
+      use of the extension after changes constitutes acceptance of the updated
+      policy.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions or concerns: <a href="mailto:vgarciadev50@gmail.com">vgarciadev50@gmail.com</a></p>
+  </body>
+</html>
